@@ -5,102 +5,45 @@
 **Grupp:** 9
 
 ## 1. Projektuppstart
+- [ ] Produktvision, målgrupp och problembeskrivning
+- [ ] NABC-modell och hisspitch
+- [ ] Fastställa Scrum-roller
 
-- [ ] Definiera produktvisionen.
-- [ ] Identifiera målgruppen.
-- [ ] Beskriv problemet som appen ska lösa.
-- [ ] Definiera appens huvudsakliga funktionalitet.
-- [ ] Färdigställ NABC-modellen.
-- [ ] Färdigställ hisspitchen.
-
-## 2. Kravhantering
-
-- [ ] Granska befintliga User Stories.
-- [ ] Ta bort dubbletter och irrelevanta krav.
-- [ ] Identifiera funktionalitet som saknas.
-- [ ] Gruppera User Stories i Epics.
-- [ ] Formulera testbara acceptanskriterier.
-- [ ] Säkerställ att kraven täcker appens funktionalitet.
-- [ ] Definiera MVP (Minimum Viable Product).
+## 2. User Stories och kravhantering
+- [ ] Välja 10 User Stories var från befintligt underlag
+  - [ ] Rami
+  - [ ] Gustav
+  - [ ] Soroush
+  - [ ] Bella
+- [ ] Gemensamt granska och bearbeta valda User Stories
+- [ ] Säkerställa att appens funktionalitet täcks
+- [ ] Formulera acceptanskriterier
 
 ## 3. Product Backlog
+- [ ] Lägga in utvalda User Stories i GitHub Projects
+- [ ] Definiera MVP och prioritera funktionalitet
+- [ ] Estimera arbetsinsatser
 
-- [ ] Lägg in User Stories i GitHub Projects.
-- [ ] Prioritera kraven utifrån användarnytta.
-- [ ] Identifiera beroenden mellan arbetsuppgifter.
-- [ ] Uppskatta arbetsinsatser med exempelvis Story Points.
-- [ ] Motivera prioriteringar och avgränsningar.
-- [ ] Uppdatera produktbackloggen kontinuerligt.
+## 4. Sprint Planning
+- [ ] Definiera sprintmål och Sprint Backlog
+- [ ] Planera arbetet utifrån gruppens kapacitet
+- [ ] Följa upp och anpassa arbetet
 
-## 4. Scrum och projektorganisation
+## 5. Design och prototyp
+- [ ] Ta fram användarflöden och mockups
+- [ ] Skapa en klickbar prototyp i Figma
 
-- [ ] Fastställ Product Owner.
-- [ ] Fastställ Scrum Master.
-- [ ] Tydliggör utvecklingsteamets ansvar.
-- [ ] Fastställ kommunikationskanaler.
-- [ ] Etablera gemensamma arbetsrutiner.
-- [ ] Bestäm hur hinder och konflikter ska hanteras.
-- [ ] Definiera Definition of Done.
+## 6. Utvärdering
+- [ ] Sprint Review
+- [ ] Sprint Retrospective
 
-## 5. Sprint Planning
-
-- [ ] Definiera sprintens längd.
-- [ ] Formulera sprintmål.
-- [ ] Välj relevanta User Stories från produktbackloggen.
-- [ ] Skapa Sprint Backlog.
-- [ ] Anpassa arbetsmängden efter gruppens kapacitet.
-- [ ] Följ upp arbetsuppgifternas status.
-
-## 6. Design och prototyp – Figma
-
-- [ ] Kartlägg användarflöden.
-- [ ] Skapa wireframes.
-- [ ] Ta fram mockups.
-- [ ] Skapa en enhetlig visuell design.
-- [ ] Utveckla en klickbar prototyp.
-- [ ] Kontrollera att prototypen motsvarar relevanta User Stories.
-- [ ] Samla in feedback och genomför förbättringar.
-
-## 7. Sprint Review
-
-- [ ] Presentera sprintens resultat.
-- [ ] Demonstrera prototypen.
-- [ ] Utvärdera resultatet mot sprintmålet.
-- [ ] Samla in feedback.
-- [ ] Uppdatera produktbackloggen.
-
-## 8. Sprint Retrospective
-
-- [ ] Identifiera vad som fungerade bra.
-- [ ] Identifiera vad som fungerade mindre bra.
-- [ ] Utvärdera kommunikation och samarbete.
-- [ ] Utvärdera val av metoder och verktyg.
-- [ ] Identifiera förbättringsåtgärder inför nästa sprint.
-
-## 9. Presentation och examination
-
-- [ ] Förbered gemensam presentation.
-- [ ] Beskriv produktvision och målgrupp.
-- [ ] Presentera kravhantering och prioriteringar.
-- [ ] Visa produktbacklog och sprintplanering.
-- [ ] Demonstrera prototypen.
-- [ ] Motivera val av agila metoder och verktyg.
-- [ ] Beskriv projektets lärdomar och förbättringsmöjligheter.
-- [ ] Säkerställ att samtliga gruppmedlemmar förstår projektet.
-
-## 10. Individuell dokumentation
-
-- [ ] För en löpande individuell loggbok i Google Docs.
-- [ ] Dokumentera egna arbetsinsatser.
-- [ ] Dokumentera beslut och motiveringar.
-- [ ] Reflektera över individuella lärdomar.
-- [ ] Analysera gruppens samarbete och kommunikation.
-- [ ] Reflektera över utmaningar och förbättringsmöjligheter.
-- [ ] Kontrollera att samtliga tio kursmål behandlas i den individuella examinationen.
-- [ ] Lämna in individuellt via Omniway enligt lärarens instruktioner.
+## 7. Presentation och examination
+- [ ] Förbereda gemensam presentation
+- [ ] Färdigställa individuella loggböcker i Google Docs
+- [ ] Individuell inlämning via Omniway
 
 ---
 
-**Viktigt:** Det finns ingen fast gräns för antalet User Stories. Kraven ska täcka appens funktionalitet och kontinuerligt bearbetas under projektets gång.
+**Notering:** Vi utgår initialt från 40 User Stories. Dessa kan ändras, kompletteras eller tas bort under projektets gång.
 
-Checklistan är ett levande arbetsdokument och ska kunna anpassas i enlighet med agila principer och lärarens instruktioner.
+Checklistan uppdateras gemensamt efter behov.
