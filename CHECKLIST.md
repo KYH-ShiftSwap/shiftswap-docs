@@ -5,16 +5,16 @@
 **Grupp:** 9
 
 ## 1. Projektuppstart
-- [ ] Produktvision, målgrupp och problembeskrivning
-- [ ] NABC-modell och hisspitch
-- [ ] Fastställa Scrum-roller
+- [X] Produktvision, målgrupp och problembeskrivning
+- [X] NABC-modell och hisspitch
+- [X] Fastställa Scrum-roller
 
 ## 2. User Stories och kravhantering
 - [ ] Välja 10 User Stories var från befintligt underlag
-  - [ ] Rami
-  - [ ] Gustav
+  - [X] Rami
+  - [X] Gustav
   - [ ] Soroush
-  - [ ] Bella
+  - [X] Bella
 - [ ] Gemensamt granska och bearbeta valda User Stories
 - [ ] Säkerställa att appens funktionalitet täcks
 - [ ] Formulera acceptanskriterier
