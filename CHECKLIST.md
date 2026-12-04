@@ -10,10 +10,10 @@
 - [X] Fastställa Scrum-roller
 
 ## 2. User Stories och kravhantering
-- [ ] Välja 10 User Stories var från befintligt underlag
+- [X] Välja 10 User Stories var från befintligt underlag
   - [X] Rami
   - [X] Gustav
-  - [ ] Soroush
+  - [X] Soroush
   - [X] Bella
 - [ ] Gemensamt granska och bearbeta valda User Stories
 - [ ] Säkerställa att appens funktionalitet täcks
