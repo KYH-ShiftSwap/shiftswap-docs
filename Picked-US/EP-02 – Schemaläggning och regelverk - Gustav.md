@@ -3,7 +3,6 @@
 **Syfte:** Passbyten ska kunna kontrolleras automatiskt mot aktuella scheman, tillgänglighet, tillämpliga arbetstidsregler och andra fastställda bytesvillkor.
  
 **Urval:** 10 av 25 User Stories
- Detta är de 10 US jag personligen valt.
 ---
  
 ## Arbetsschema och passinformation
