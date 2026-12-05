@@ -44,20 +44,4 @@ Som medarbetare vill jag kunna identifiera ett bytesärendes status med text ell
 
 Som medarbetare vill jag kunna se vad som behöver rättas när en åtgärd i appen inte kan genomföras så att jag kan fortsätta utan onödiga försök.
 
-## Preliminär prioritering i Product Backlog
 
-| User Story | MoSCoW | Story Points |
-|---|---|---:|
-| US-01 – Startsida | Must have | 3 |
-| US-02 – Navigation | Must have | 2 |
-| US-03 – Bytesstatus | Must have | 2 |
-| US-04 – Användarprofil | Should have | 3 |
-| US-12 – Accepterat bytesförslag | Should have | 2 |
-| US-14 – Genomfört passbyte | Must have | 2 |
-| US-17 – Notifieringskanaler | Could have | 2 |
-| US-18 – Anpassa notifikationer | Should have | 2 |
-| US-24 – Status utan färgberoende | Must have | 1 |
-| US-25 – Felmeddelanden | Must have | 2 |
-| **Totalt** |  | **21** |
-
-*Prioriteringarna och Story Points är preliminära förslag och bör bekräftas gemensamt under Planning Poker.*
