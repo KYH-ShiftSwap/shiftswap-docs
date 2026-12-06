@@ -1,0 +1,214 @@
+title,description,key,url
+EP-01-US-01 – Publicera arbetspass för byte,"## User Story
+
+Som medarbetare vill jag kunna publicera ett av mina arbetspass för byte så att jag kan hitta en kollega som vill byta med mig.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren kan välja ett eget schemalagt arbetspass.
+- [ ] Medarbetaren kan förhandsgranska bytesförslaget före publicering.
+- [ ] Medarbetaren kan ange giltighetstid inom verksamhetens tillåtna tidsgränser.
+- [ ] Bytesförslaget stängs automatiskt när giltighetstiden löpt ut.
+- [ ] Ett öppet bytesförslag kan återkallas innan båda parterna har accepterat de slutliga bytesvillkoren.",EP-01-US-01,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/1
+EP-01-US-07 – Automatisk matchning,"## User Story
+
+Som medarbetare vill jag få automatiska matchningsförslag utifrån mitt schema och mina önskemål så att jag slipper kontakta varje kollega individuellt.
+
+## Acceptanskriterier
+
+- [ ] Systemet identifierar potentiella matchningar utifrån medarbetarens schema och önskemål.
+- [ ] Endast aktiva bytesförslag visas som matchningsalternativ.
+- [ ] Medarbetaren kan granska föreslagna matchningar.
+- [ ] Systemet informerar medarbetaren om inga matchningar hittas.
+- [ ] Om inga matchningar hittas kan medarbetaren gå vidare och publicera ett eget bytesförslag enligt EP-01-US-01.",EP-01-US-07,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/2
+EP-01-US-11 – Acceptera bytesförslag,"## User Story
+
+Som medarbetare vill jag kunna acceptera ett öppet bytesförslag direkt i appen så att jag kan komma överens med en kollega utan en administrativ mellanhand.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren kan acceptera ett aktivt bytesförslag.
+- [ ] Förfallna eller återkallade bytesförslag kan inte accepteras.
+- [ ] Båda parterna måste acceptera samma slutliga bytesvillkor.
+- [ ] Ändrade bytesvillkor måste accepteras på nytt.
+- [ ] Överenskommelsen låses när båda parterna har accepterat de slutliga bytesvillkoren.
+- [ ] Ingen av parterna kan därefter återkalla överenskommelsen.",EP-01-US-11,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/3
+EP-01-US-22 – Genomföra regelrätt passbyte automatiskt,"## User Story
+
+Som medarbetare vill jag att ett gemensamt accepterat passbyte genomförs automatiskt när alla kontroller godkänts så att jag slipper vänta på manuell handläggning.
+
+## Acceptanskriterier
+
+- [ ] Båda parterna har accepterat de slutliga bytesvillkoren.
+- [ ] Samtliga obligatoriska regelkontroller har godkänts.
+- [ ] Passbytet genomförs utan manuell handläggning.
+- [ ] Båda medarbetarnas arbetsscheman uppdateras.
+- [ ] Båda medarbetarna får en bekräftelse på genomfört passbyte.
+- [ ] Om någon obligatorisk kontroll underkänns genomförs inte bytet och ursprungliga arbetsscheman förblir oförändrade.",EP-01-US-22,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/5
+EP-02-US-01 – Visa aktuellt arbetsschema,"## User Story
+
+Som medarbetare vill jag kunna se mitt aktuella arbetsschema så att jag kan planera min arbetstid och min fritid.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren kan se sina schemalagda arbetspass.
+- [ ] Datum, starttid, sluttid och arbetsplats visas för respektive arbetspass.
+- [ ] Genomförda passbyten återspeglas i arbetsschemat.",EP-02-US-01,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/6
+EP-02-US-07 – Kontrollera schemakrockar,"## User Story
+
+Som medarbetare vill jag att överlappande arbetspass kontrolleras automatiskt före ett byte så att jag inte blir schemalagd på två platser samtidigt.
+
+## Acceptanskriterier
+
+- [ ] Systemet kontrollerar båda medarbetarnas arbetsscheman.
+- [ ] Överlappande arbetspass identifieras automatiskt.
+- [ ] Passbyten som orsakar schemakrockar förhindras.
+- [ ] Berörda medarbetare informeras om identifierade schemakrockar.",EP-02-US-07,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/7
+EP-02-US-16 – Tillämpa rätt kollektivavtalsregler,"## User Story
+
+Som regeladministratör vill jag kunna koppla tillämpliga avtalsregler till respektive personalgrupp så att automatiska kontroller utgår från rätt regelverk.
+
+## Acceptanskriterier
+
+- [ ] Tillämpliga avtalsregler kan kopplas till respektive personalgrupp.
+- [ ] Verksamhetsansvarig kan ange lokala bytesvillkor.
+- [ ] Systemet tillämpar rätt regelverk för respektive medarbetare.
+- [ ] Endast behöriga användare kan ändra regelverket.",EP-02-US-16,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/8
+EP-02-US-20 – Kontrollera regler före genomförande,"## User Story
+
+Som verksamhetsansvarig vill jag att samtliga tillämpliga kontroller körs på nytt precis före genomförandet så att ett tidigare giltigt erbjudande inte genomförs när förutsättningarna har förändrats.
+
+## Acceptanskriterier
+
+- [ ] Systemet kontrollerar tillämpliga krav på dygnsvila.
+- [ ] Systemet kontrollerar tillämpliga krav på veckovila.
+- [ ] Systemet kontrollerar schemakrockar på nytt.
+- [ ] Systemet kontrollerar tillämpliga kollektivavtalsregler och lokala bytesvillkor.
+- [ ] Passbytet genomförs endast om samtliga obligatoriska kontroller godkänts.
+- [ ] Medarbetarna får en begriplig motivering om passbytet stoppas.",EP-02-US-20,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/9
+EP-02-US-21 – Uppdatera båda medarbetarnas scheman,"## User Story
+
+Som schemaansvarig vill jag att båda medarbetarnas scheman uppdateras automatiskt som en sammanhållen ändring så att inte endast ena sidan av bytet registreras.
+
+## Acceptanskriterier
+
+- [ ] Scheman uppdateras först när passbytet har accepterats och samtliga obligatoriska kontroller godkänts.
+- [ ] Båda medarbetarnas scheman uppdateras som en sammanhållen ändring.
+- [ ] Endast ena medarbetarens schema får inte uppdateras separat.
+- [ ] Om schemauppdateringen misslyckas förblir båda ursprungliga scheman oförändrade.",EP-02-US-21,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/10
+EP-03-US-01 – Logga in med arbetskonto,"## User Story
+
+Som medarbetare vill jag kunna logga in med mitt arbetskonto så att jag får säker åtkomst till rätt verksamhets arbetspass.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren kan logga in med ett giltigt arbetskonto.
+- [ ] Medarbetaren får endast åtkomst till sin behöriga verksamhet.
+- [ ] Medarbetaren kan logga ut från appen.
+- [ ] Medarbetaren kan avsluta aktiva sessioner på andra enheter.
+- [ ] Ogiltiga eller avvecklade arbetskonton nekas åtkomst.",EP-03-US-01,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/11
+EP-03-US-07 – Tilldela användarroller,"## User Story
+
+Som behörighetsadministratör vill jag kunna tilldela roller med definierade behörigheter så att varje användare får tillgång till de funktioner som krävs för arbetet.
+
+## Acceptanskriterier
+
+- [ ] Behörighetsadministratören kan tilldela och ändra användarroller.
+- [ ] Varje roll har definierade behörigheter.
+- [ ] Användarens åtkomst begränsas till tillåtna organisatoriska enheter.
+- [ ] Behörighetsadministratören kan återkalla åtkomsten när en anställning upphör.
+- [ ] Aktiva sessioner avslutas när användarens åtkomst återkallas.
+- [ ] Obehöriga användare förhindras från att komma åt skyddade funktioner och uppgifter.",EP-03-US-07,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/12
+EP-03-US-11 – Kontrollera minimibemanning,"## User Story
+
+Som bemanningsansvarig vill jag att bemanningsnivån kontrolleras automatiskt före varje passbyte så att fastställda minimikrav upprätthålls.
+
+## Acceptanskriterier
+
+- [ ] Systemet kontrollerar bemanningsnivån för berörda arbetspass.
+- [ ] Kontrollen utgår från verksamhetens fastställda minimikrav.
+- [ ] Passbyten som medför otillräcklig bemanning förhindras.
+- [ ] Bemanningskontrollen genomförs på nytt före det slutliga passbytet.",EP-03-US-11,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/13
+EP-03-US-12 – Kontrollera kompetenskrav,"## User Story
+
+Som verksamhetsansvarig vill jag att medarbetarens registrerade kompetens kontrolleras mot passets krav så att arbetet utförs av personal med rätt kompetens.
+
+## Acceptanskriterier
+
+- [ ] Systemet kontrollerar båda medarbetarnas registrerade kompetenser.
+- [ ] Kompetenserna jämförs med respektive arbetspass kompetenskrav.
+- [ ] Passbyten som inte uppfyller kompetenskraven förhindras.
+- [ ] Kompetenskraven kontrolleras på nytt före det slutliga passbytet.",EP-03-US-12,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/14
+EP-03-US-24 – Skydda händelsehistorik,"## User Story
+
+Som informationssäkerhetsansvarig vill jag att obehöriga användare förhindras från att ändra relevanta händelseloggar så att granskningsunderlaget förblir tillförlitligt.
+
+## Acceptanskriterier
+
+- [ ] Relevanta händelser och förändringar registreras i händelsehistoriken.
+- [ ] Händelser registreras med tidpunkt och berörd användare.
+- [ ] Endast behöriga användare får tillgång till granskningsunderlaget.
+- [ ] Obehöriga användare förhindras från att ändra eller radera händelseloggar.",EP-03-US-24,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/15
+EP-04-US-01 – Visa personlig startsida,"## User Story
+
+Som medarbetare vill jag kunna se mitt nästa arbetspass och aktuella bytesärenden på startsidan så att jag snabbt får en överblick över det som berör mig.
+
+## Acceptanskriterier
+
+- [ ] Nästa schemalagda arbetspass visas på startsidan.
+- [ ] Aktuella bytesärenden visas på startsidan.
+- [ ] Medarbetaren kan öppna respektive bytesärende direkt från startsidan.
+- [ ] Informationen återspeglar aktuellt schema och aktuell bytesstatus.",EP-04-US-01,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/16
+EP-04-US-03 – Visa aktuell bytesstatus,"## User Story
+
+Som medarbetare vill jag kunna se en tydlig status på ett bytesärende så att jag kan skilja öppna, pågående, genomförda och stoppade byten åt.
+
+## Acceptanskriterier
+
+- [ ] Varje bytesärende har en tydlig och aktuell status.
+- [ ] Öppna, pågående, genomförda och stoppade byten kan särskiljas.
+- [ ] Status visas med text och eventuellt kompletterande symboler och färger.
+- [ ] Statusinformationen är inte beroende av färgseende.
+- [ ] När ett passbyte stoppas visas en begriplig motivering.",EP-04-US-03,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/18
+EP-04-US-14 – Ta emot notifikationer om passbyten,"## User Story
+
+Som medarbetare vill jag få notifikationer om viktiga händelser i mina bytesärenden så att jag kan följa deras utveckling och planera min arbetstid.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren får en notifikation när en kollega accepterar ett bytesförslag.
+- [ ] Medarbetaren får en notifikation när ett passbyte har genomförts och schemat uppdaterats.
+- [ ] Notifikationer skickas enligt medarbetarens tillåtna kanalinställningar.
+- [ ] Det framgår vilket bytesärende notifikationen avser.
+- [ ] Genomförda passbyten kommuniceras först när schemauppdateringen har slutförts.",EP-04-US-14,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/20
+EP-01-US-13 – Lämna motförslag,"## User Story
+
+Som medarbetare vill jag kunna föreslå ett annat eget pass i utbyte så att jag kan hitta en överenskommelse när det ursprungliga alternativet inte passar.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren kan lämna ett motförslag med ett annat eget arbetspass.
+- [ ] Mottagaren kan acceptera eller avböja motförslaget.
+- [ ] Ett avböjt motförslag stänger inte det ursprungliga bytesförslaget.
+- [ ] Båda parterna måste acceptera de ändrade bytesvillkoren innan överenskommelsen låses.",EP-01-US-13,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/4
+EP-04-US-02 – Navigera mellan huvudfunktioner,"## User Story
+
+Som medarbetare vill jag enkelt kunna växla mellan schema, passbyten och notifikationer så att jag hittar rätt funktion utan onödiga steg.
+
+## Acceptanskriterier
+
+- [ ] Schema, passbyten och notifikationer är tillgängliga från huvudnavigationen.
+- [ ] Det framgår tydligt vilken del av appen medarbetaren befinner sig i.
+- [ ] Navigationen är konsekvent i hela appen.
+- [ ] Medarbetaren kan återgå till startsidan.",EP-04-US-02,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/17
+EP-04-US-04 – Hantera användarprofil,"## User Story
+
+Som medarbetare vill jag kunna se min arbetsrelaterade profil och ändra tillåtna personliga inställningar så att appen fungerar utifrån mina behov.
+
+## Acceptanskriterier
+
+- [ ] Medarbetaren kan se sin arbetsrelaterade profil.
+- [ ] Medarbetaren kan ändra tillåtna personliga inställningar.
+- [ ] Medarbetaren kan välja bland verksamhetens tillåtna notifieringskanaler.
+- [ ] Medarbetaren kan aktivera och avaktivera valfria notifikationer.
+- [ ] Obligatoriska notifikationer kan inte avaktiveras.",EP-04-US-04,https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/19
