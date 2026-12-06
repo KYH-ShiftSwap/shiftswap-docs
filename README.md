@@ -33,3 +33,18 @@ resonemang och genomförde vid behov nya omröstningar.
 
 Slutgiltiga Story Points dokumenteras i Product Backlog
 i GitHub Projects.
+
+## Gemensamma kvalitetskrav
+
+### Integritet och informationssäkerhet
+
+- Privata frånvaroskäl får inte avslöjas för kollegor.
+- Känsliga uppgifter får inte exponeras i felmeddelanden
+  eller notifikationer.
+- Åtkomst till information styrs av användarens behörigheter.
+
+### Användbarhet och tillgänglighet
+
+- Statusinformation får inte enbart förmedlas genom färg.
+- Felmeddelanden ska vara begripliga och vägledande.
+- Navigationen ska vara tydlig och konsekvent.
