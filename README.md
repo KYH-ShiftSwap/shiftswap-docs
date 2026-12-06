@@ -1,2 +1,35 @@
-# shiftswap-docs
-Gemensam projektdokumentation och kravhantering för ShiftSwap – Grupp 9.
+# ShiftSwap – Grupp 9
+
+Gemensam projektdokumentation och kravhantering för ShiftSwap.
+
+**Utbildning:** KYH – DSO26  
+**Kurs:** Agila metoder och kravhantering
+
+## Projektlänkar
+
+- [Produktvision](ShiftSwap-produktvision.md)
+- [Projektchecklista](CHECKLIST.md)
+- [Product Backlog](https://github.com/orgs/KYH-ShiftSwap/projects/2)
+- [User Stories](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues)
+
+## Estimering – Planning Poker
+
+**Verktyg:** [Planning Poker Web](https://planningpokerweb.com/)  
+**Datum:** 2026-12-06  
+**Deltagare:** Rami, Gustav, Bella och Soroush.  
+**Metod:** Planning Poker med Fibonacci-skalan.
+
+Samtliga 20 User Stories estimerades gemensamt utifrån
+arbetsinsats, teknisk komplexitet och osäkerhet.
+
+Vid avvikande uppskattningar diskuterade gruppen sina
+resonemang och genomförde vid behov nya omröstningar.
+
+### Lärdomar
+
+- En funktion kan vara enkel att använda men komplex att utveckla.
+- Story Points beskriver relativ arbetsinsats, komplexitet och osäkerhet.
+- Beroenden mellan User Stories behöver beaktas för att undvika dubbelestimering.
+
+Slutgiltiga Story Points dokumenteras i Product Backlog
+i GitHub Projects.
