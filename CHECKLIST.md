@@ -15,14 +15,14 @@
   - [X] Gustav
   - [X] Soroush
   - [X] Bella
-- [ ] Gemensamt granska och bearbeta valda User Stories
-- [ ] Säkerställa att appens funktionalitet täcks
-- [ ] Formulera acceptanskriterier
+- [X] Gemensamt granska och bearbeta valda User Stories
+- [X] Säkerställa att appens funktionalitet täcks
+- [X] Formulera acceptanskriterier
 
 ## 3. Product Backlog
-- [ ] Lägga in utvalda User Stories i GitHub Projects
-- [ ] Definiera MVP och prioritera funktionalitet
-- [ ] Estimera arbetsinsatser
+- [X] Lägga in utvalda User Stories i GitHub Projects
+- [X] Definiera MVP och prioritera funktionalitet
+- [X] Estimera arbetsinsatser
 
 ## 4. Sprint Planning
 - [ ] Definiera sprintmål och Sprint Backlog
