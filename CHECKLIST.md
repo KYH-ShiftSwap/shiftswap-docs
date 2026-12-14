@@ -26,8 +26,12 @@
 
 ## 4. Sprint Planning
 - [ ] Förankra [förslag till sprintmål och Sprint Backlog](SPRINT-1.md) gemensamt
-- [X] Bryta ned samtliga 20 User Stories till utvecklingsuppgifter i GitHub Issues
-- [ ] Planera arbetet utifrån gruppens kapacitet
+- [X] Bryta ned samtliga 20 User Stories till utvecklingsuppgifter i GitHub Issues (21 Tasks)
+- [X] Lägga in samtliga 21 Tasks i Development Sprint 1 – Fiktiv
+- [X] Registrera Estimated Hours för utvecklingsuppgifterna (301 timmar enligt sprinttavlan 2026-12-14; preliminära estimat)
+- [ ] Kontrollera att samtliga Tasks har rätt Parent issue (Sub-issue)
+- [ ] Förankra tidsestimaten och kontrollera avvikande värden
+- [ ] Planera arbetet utifrån fiktiv utvecklarkapacitet, prioritera beroenden och avgränsa sprintens omfattning
 - [ ] Följa upp och anpassa arbetet
 
 ## 5. Design och prototyp
