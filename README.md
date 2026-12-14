@@ -14,6 +14,7 @@ Gemensam projektdokumentation och kravhantering för ShiftSwap.
 - [Figma – ShiftSwap TEST (desktop och mobil)](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST)
 - [Kravspårbarhet och prototyptest](KRAVSPARBARHET.md)
 - [Fiktiv utvecklarsprint – Sprint 1](SPRINT-1.md)
+- Sprintgranskningar (kursprojektet): [Sprint 1 – efterhandsgranskning](sprint-reviews/SPRINT-1-REVIEW.md) · [Sprint 2 – efterhandsgranskning](sprint-reviews/SPRINT-2-REVIEW.md) · [Sprint 3 – Review-underlag](sprint-reviews/SPRINT-3-REVIEW.md)
 
 ## Estimering – Planning Poker
 
