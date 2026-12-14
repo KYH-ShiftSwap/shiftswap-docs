@@ -13,6 +13,7 @@ Gemensam projektdokumentation och kravhantering för ShiftSwap.
 - [User Stories](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues)
 - [Figma – ShiftSwap TEST (desktop och mobil)](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST)
 - [Kravspårbarhet och prototyptest](KRAVSPARBARHET.md)
+- [Fiktiv utvecklarsprint – Sprint 1](SPRINT-1.md)
 
 ## Estimering – Planning Poker
 
