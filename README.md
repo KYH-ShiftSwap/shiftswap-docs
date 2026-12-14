@@ -11,6 +11,8 @@ Gemensam projektdokumentation och kravhantering för ShiftSwap.
 - [Projektchecklista](CHECKLIST.md)
 - [Product Backlog](https://github.com/orgs/KYH-ShiftSwap/projects/2)
 - [User Stories](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues)
+- [Figma – ShiftSwap TEST (desktop och mobil)](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST)
+- [Kravspårbarhet och prototyptest](KRAVSPARBARHET.md)
 
 ## Estimering – Planning Poker
 
@@ -48,3 +50,7 @@ i GitHub Projects.
 - Statusinformation får inte enbart förmedlas genom färg.
 - Felmeddelanden ska vara begripliga och vägledande.
 - Navigationen ska vara tydlig och konsekvent.
+
+## Status och verifiering
+
+Projektet är ett utbildningsprojekt med en klickbar prototyp och fiktiv utvecklingssprint. Stängda User Stories och ikryssade acceptanskriterier i GitHub ska inte i sig tolkas som verifierad implementation. Se kravspårbarheten för skillnaden mellan designstöd, prototyptest och teknisk verifiering. Gruppens beslut om arbetsflöde och Definition of Done behöver förankras gemensamt.
