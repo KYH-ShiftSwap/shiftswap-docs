@@ -25,13 +25,16 @@
 - [X] Estimera arbetsinsatser
 
 ## 4. Sprint Planning
-- [ ] Definiera sprintmål och Sprint Backlog
+- [ ] Förankra [förslag till sprintmål och Sprint Backlog](SPRINT-1.md) gemensamt
+- [X] Bryta ned samtliga 20 User Stories till utvecklingsuppgifter i GitHub Issues
 - [ ] Planera arbetet utifrån gruppens kapacitet
 - [ ] Följa upp och anpassa arbetet
 
 ## 5. Design och prototyp
-- [ ] Ta fram användarflöden och mockups
-- [ ] Skapa en klickbar prototyp i Figma
+- [X] Ta fram användarflöden och mockups
+- [X] Skapa en klickbar prototyp i Figma (desktop och mobil)
+- [X] Dokumentera [kravspårbarhet och testscenarier](KRAVSPARBARHET.md)
+- [ ] Genomföra fullständigt klicktest och användartest
 
 ## 6. Utvärdering
 - [ ] Sprint Review
