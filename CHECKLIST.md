@@ -41,7 +41,10 @@
 - [ ] Genomföra fullständigt klicktest och användartest
 
 ## 6. Utvärdering
-- [ ] Sprint Review
+- [X] Ta fram underlag för efterhandsgranskning av [Sprint 1](sprint-reviews/SPRINT-1-REVIEW.md) och [Sprint 2](sprint-reviews/SPRINT-2-REVIEW.md)
+- [ ] Genomföra och förankra efterhandsgranskningarna med gruppen (ordinarie Sprint Reviews missades)
+- [X] Förbereda [Sprint 3 Review](sprint-reviews/SPRINT-3-REVIEW.md)
+- [ ] Genomföra Sprint 3 Review, dokumentera återkoppling och anpassa Product Backlog
 - [ ] Sprint Retrospective
 
 ## 7. Presentation och examination
