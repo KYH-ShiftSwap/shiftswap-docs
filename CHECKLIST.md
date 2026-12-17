@@ -44,13 +44,13 @@
 
 ## 6. Utvärdering
 - [X] Ta fram underlag för efterhandsgranskning av [Sprint 1](sprint-reviews/SPRINT-1-REVIEW.md) och [Sprint 2](sprint-reviews/SPRINT-2-REVIEW.md)
-- [ ] Genomföra och förankra efterhandsgranskningarna med gruppen (ordinarie Sprint Reviews missades)
+- [X] Genomföra och förankra efterhandsgranskningarna med gruppen (ordinarie Sprint Reviews missades)
 - [X] Förbereda [Sprint 3 Review](sprint-reviews/SPRINT-3-REVIEW.md)
-- [ ] Genomföra Sprint 3 Review, dokumentera återkoppling och anpassa Product Backlog
-- [ ] Sprint Retrospective
+- [X] Genomföra Sprint 3 Review, dokumentera återkoppling och anpassa Product Backlog
+- [X] Sprint Retrospective
 
 ## 7. Presentation och examination
-- [ ] Förbereda gemensam presentation
+- [X] Förbereda gemensam presentation
 - [ ] Färdigställa individuella loggböcker i Google Docs
 - [ ] Individuell inlämning via Omniway
 
