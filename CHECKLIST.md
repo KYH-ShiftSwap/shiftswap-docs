@@ -54,6 +54,8 @@
 
 ---
 
-**Notering:** Vi utgår initialt från 40 User Stories. Dessa kan ändras, kompletteras eller tas bort under projektets gång.
+**Notering:** Projektets kravarbete inleddes med cirka 200 User Stories som successivt bearbetades och reducerades till cirka 100. Därefter valde varje gruppmedlem ut 10 User Stories för gemensam granskning och prioritering. Slutligen fastställdes 20 User Stories som grund för vår Product Backlog och MVP.
+
+Product Backlog kan fortsatt förändras utifrån användarfeedback, nya insikter och omprioriteringar under projektets gång.
 
 Checklistan uppdateras gemensamt efter behov.
