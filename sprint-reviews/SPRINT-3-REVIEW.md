@@ -1,43 +1,50 @@
 # Sprint 3 – Underlag för Sprint Review
 
-**Uppdaterad:** 2026-12-14  
-**Status:** Pågående sprint; mötet är ännu inte dokumenterat som genomfört. Detta är ett förberett underlag som kompletteras under Review.
+**Period:** 14–17 december 2026  
+**Senast dokumenterad status:** 14 december 2026  
+**Status:** Detta är ett förberett underlag. Vi har ännu inte dokumenterat här att en Sprint Review genomförts.
 
-## Planerad inriktning
-Enligt [EP-04 – Mockups och sprintar](../EP-04-mockups-och-sprintar.md): profil och inställningar, kontaktuppgifter, notifieringskanaler och navigation mellan sex huvudvyer. Gruppen behöver bekräfta sitt gemensamma Sprint Goal vid granskningen.
+## Sprintmål – planerad inriktning
 
-## Dokumenterat resultat hittills
-- Den 14 december stängdes de återstående fyra ursprungliga kravissues: #4, #5, #13 och #19. Samtliga 20 är därmed registrerade som stängda, utan att detta innebär verifierad implementation.
-- Nuvarande Figma-version innehåller desktop- och mobilvyer för bland annat profil, inställningar, motförslag, genomfört passbyte och stopp vid vila eller minimibemanning.
-- Kravspårbarhet, testscenarier och fiktiv utvecklarsprint dokumenterades den 14 december.
-- Samtliga 20 User Stories bröts ned till totalt 21 utvecklingsissues. Enligt gruppens sprinttavla samma dag har 21 Tasks lagts i Development Sprint 1 – Fiktiv, med preliminärt 301 estimerade timmar. Kapacitet, prioritering och avgränsning behöver förankras. Den fiktiva utvecklarsprinten är separat från kursprojektets Sprint 3.
+**Målet var att medarbetaren skulle kunna se sin profil, hitta sina inställningar och ta sig mellan prototypens sex huvudvyer.**
 
-## Föreslagen demonstration
-- [Min profil – desktop](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-893) / [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-130)
-- [Inställningar – desktop](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-1116) / [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-158)
-- [Motförslag](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2127-382)
-- [Genomfört passbyte](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=123-114)
-- [Stopp vid minimibemanning](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2146-110)
-- Demonstrera navigation och växling mellan desktop och mobil.
-- Visa kravspårbarhet och hur utvecklingstasks kopplas till User Stories.
+I planen ingick också kontaktuppgifter och val av kanal för notifikationer. Målet bygger på den dokumenterade planen för mockuperna; gruppen behöver bekräfta om det motsvarar det sprintmål ni faktiskt kom överens om.
 
-## Föreslagen agenda (30 minuter)
-1. Bekräfta Sprint Goal och vad som faktiskt levererats (5 min).
-2. Demonstrera prototypen för gruppen och tillgängliga intressenter (10 min).
-3. Samla återkoppling och diskutera kvarstående risker eller behov (10 min).
-4. Anpassa Product Backlog utifrån resultatet (5 min).
+## Vad vi har dokumenterat hittills
 
-## Fylls i vid genomförd Sprint Review
-- Datum och deltagare:
-- Sprint Goal och bedömning av måluppfyllelse:
-- Resultat som demonstrerades:
-- Feedback från intressenter:
-- Kvarstående arbete och avvikelser:
-- Beslutade ändringar i Product Backlog (länka Issues):
+- Den 14 december stängdes de sista fyra ursprungliga kravärendena (#4, #5, #13 och #19). Alla 20 var därmed markerade som stängda i GitHub. Det betyder inte att funktionerna är färdigprogrammerade.
+- Den nuvarande Figma-prototypen innehåller vyer för dator och mobil, bland annat profil, inställningar, motförslag och olika resultat av passbyten.
+- Den 14 december dokumenterade vi även kravspårbarhet och testscenarier.
+- Vi planerade en **separat, fiktiv utvecklarsprint**. Där har våra 20 User Stories delats upp i 21 utvecklingsuppgifter, med en preliminär total uppskattning på 301 timmar. Det är inte samma sak som kursprojektets Sprint 3, och timmarna är inte nedlagd arbetstid.
 
-## Källor
-- [EP-04-planen](../EP-04-mockups-och-sprintar.md)
+## Förslag på vad vi visar
+
+- [Min profil – dator](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-893) och [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-130)
+- [Inställningar – dator](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-1116) och [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-158)
+- [Motförslag vid passbyte](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2127-382)
+- [Exempel på genomfört passbyte](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=123-114)
+- [Exempel på stopp på grund av bemanningskrav](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2146-110)
+
+## Så kan vi genomföra vår Sprint Review
+
+1. **Gå igenom sprintmålet:** Vad hade vi tänkt få klart?
+2. **Visa resultatet:** Vad fungerar att visa i prototypen, och vad återstår?
+3. **Diskutera återkopplingen:** Vad tycker användare och andra som har sett prototypen?
+4. **Bestäm nästa steg:** Ska något ändras eller läggas till i Product Backlog?
+
+## Fyll i efter mötet
+
+- **Datum och deltagare:** 
+- **Sprintmål som gruppen bekräftade:** 
+- **Vad vi visade:** 
+- **Blev sprintmålet uppnått? Vad är vi osäkra på?** 
+- **Vilken återkoppling fick vi?** 
+- **Vad återstår att göra?** 
+- **Beslut om ändringar i Product Backlog (länka gärna till GitHub Issues):** 
+
+## Underlag
+
+- [Plan för mockuper och sprintar](../EP-04-mockups-och-sprintar.md)
 - [Kravspårbarhet och testscenarier](../KRAVSPARBARHET.md)
-- [Fiktiv utvecklarsprint](../SPRINT-1.md)
+- [Separat plan för fiktiv utvecklarsprint](../SPRINT-1.md)
 - [Projektchecklista](../CHECKLIST.md)
-- [GitHub Issues](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues)
