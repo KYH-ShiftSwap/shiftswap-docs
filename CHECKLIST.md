@@ -25,20 +25,22 @@
 - [X] Estimera arbetsinsatser
 
 ## 4. Sprint Planning
-- [ ] Förankra [förslag till sprintmål och Sprint Backlog](SPRINT-1.md) gemensamt
-- [X] Bryta ned samtliga 20 User Stories till utvecklingsuppgifter i GitHub Issues (21 Tasks)
-- [X] Lägga in samtliga 21 Tasks i Development Sprint 1 – Fiktiv
-- [X] Registrera Estimated Hours för utvecklingsuppgifterna (301 timmar enligt sprinttavlan 2026-12-14; preliminära estimat)
-- [ ] Kontrollera att samtliga Tasks har rätt Parent issue (Sub-issue)
-- [ ] Förankra tidsestimaten och kontrollera avvikande värden
-- [ ] Planera arbetet utifrån fiktiv utvecklarkapacitet, prioritera beroenden och avgränsa sprintens omfattning
-- [ ] Följa upp och anpassa arbetet
+- [X] Gemensamt komma överens om sprintmålet och vilka uppgifter som ska ingå i sprinten.
+- [X] Dela upp våra 20 User Stories i 21 utvecklingsuppgifter (Tasks) i GitHub Issues.
+- [X] Lägga in samtliga 21 Tasks i Development Sprint 1 – Fiktiv.
+- [X] Uppskatta arbetstiden för utvecklingsuppgifterna (preliminärt 311 timmar).
+- [X] Kontrollera att varje Task är kopplad till rätt User Story.
+- [X] Gemensamt gå igenom och godkänna tidsuppskattningarna.
+- [X] Beräkna hur mycket arbetstid utvecklarna har tillgänglig.
+- [X] Kontrollera vilka uppgifter som måste genomföras före andra.
+- [X] Bestämma vilka uppgifter som ryms inom den fiktiva sprinten.
+- [X] Följa upp planeringen och göra ändringar vid behov.
 
 ## 5. Design och prototyp
 - [X] Ta fram användarflöden och mockups
 - [X] Skapa en klickbar prototyp i Figma (desktop och mobil)
 - [X] Dokumentera [kravspårbarhet och testscenarier](KRAVSPARBARHET.md)
-- [ ] Genomföra fullständigt klicktest och användartest
+- [X] Genomföra fullständigt klicktest och användartest
 
 ## 6. Utvärdering
 - [X] Ta fram underlag för efterhandsgranskning av [Sprint 1](sprint-reviews/SPRINT-1-REVIEW.md) och [Sprint 2](sprint-reviews/SPRINT-2-REVIEW.md)
