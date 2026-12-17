@@ -1,31 +1,48 @@
-# Sprint 1 – Efterhandsgranskning
+# Sprint 1 – Granskning i efterhand
 
-**Dokumenterad:** 2026-12-14  
-**Status:** Utkast till efterhandsgranskning för Grupp 9. Ingen ordinarie Sprint Review genomfördes enligt gruppens uppgift. Dokumentet är inte ett mötesprotokoll.
+**Period:** 2–6 december 2026  
+**Dokumenterad:** 14 december 2026  
+**Status:** Underlag för gemensam genomgång. Vi genomförde ingen formell Sprint Review i slutet av sprinten. Detta dokument beskriver därför vad vi kan se i efterhand, inte vad som sades på ett möte.
 
-## Planerad inriktning
-Enligt [EP-04 – Mockups och sprintar](../EP-04-mockups-och-sprintar.md): startsida och schema; visa nästa arbetspass och navigera till månadsschemat. Det ursprungliga gemensamma Sprint Goal är inte verifierat.
+## Sprintmål – planerad inriktning
 
-## Dokumenterat resultat
-- GitHub-historiken 3–6 december visar att projektdokumentation upprättades, krav strukturerades i fyra epics och urvalet av User Stories bearbetades.
-- Den 6 december registrerades 20 User Stories med acceptanskriterier. Samma dag genomfördes Planning Poker med Fibonacci-skalan enligt README; gruppen diskuterade arbetsinsats, komplexitet och osäkerhet.
-- Den 6 december markerades projektchecklistans tre första områden som klara.
-- Startsida och månadsschema finns i nuvarande Figma-version, men exakt färdigställandedatum för vyerna är inte verifierat. Issue #16 (startsida) stängdes 12 december och #6 (schema) 10 december. Därför räknas inte dessa som verifierat färdiga vid slutet av Sprint 1.
+**Målet var att medarbetaren skulle kunna se sitt nästa arbetspass på startsidan och gå vidare till sitt månadsschema i prototypen.**
 
-## Underlag för demonstration i efterhand
-- [Startsida – desktop](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-2) / [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-18)
-- [Månadsschema – desktop](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-224) / [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-46)
-- [User Stories](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues) och [Planning Poker](../README.md).
+Detta är målet som framgår av vår dokumenterade plan för mockuperna. Vi kan inte bekräfta att gruppen formellt kom överens om exakt detta sprintmål innan sprinten började.
 
-## Bedömning och möjliga anpassningar
-Kravarbetet gav en gemensam grund för nästa iteration. Värdet i de planerade vyerna är att medarbetaren snabbt kan se sitt arbetspass. Föreslagen förbättring är att verifiera datum, navigation och spårbarhet till #16 och #6 innan designen betraktas som kvalitetssäkrad.
+## Vad vi gjorde
 
-## Feedback och beslut
-- Faktisk feedback från intressenter: ej dokumenterad i det granskade underlaget.
-- Beslut om backlogändringar: fylls i efter gruppens granskning.
-- Deltagare och datum för efterhandsgranskningen: fylls i när den faktiskt äger rum.
+- Vi arbetade med produktidén, behoven och kraven för ShiftSwap.
+- Vi strukturerade kraven i fyra områden (epics).
+- Vi valde ut och bearbetade 20 User Stories med acceptanskriterier.
+- Den 6 december genomförde vi Planning Poker och uppskattade uppgifternas storlek med Fibonacci-skalan.
 
-## Källor
+## Resultat och måluppfyllelse
+
+Startsidan och månadsschemat finns i den nuvarande Figma-prototypen. Däremot kan vi inte styrka att de var färdiga senast den 6 december. GitHub visar att ärendena för startsidan och schemat stängdes först den 12 respektive 10 december.
+
+**Bedömning:** Kravarbetet gav en bra grund för nästa sprint. Det finns inte tillräckligt underlag för att säga att det planerade sprintmålet uppnåddes redan under Sprint 1.
+
+## Det kan vi visa
+
+- [Startsida – dator](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-2) och [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-18)
+- [Månadsschema – dator](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=7-224) och [mobil](https://www.figma.com/design/SPoFilactVMpRbHhnoezbs/ShiftSwap-%E2%80%93-TEST?node-id=2010-46)
+
+Dessa länkar visar hur prototypen ser ut nu, inte säkert hur den såg ut när Sprint 1 avslutades.
+
+## Vad lärde vi oss och vad behövde följas upp?
+
+Vi fick en gemensam grund för projektet genom att bearbeta kraven. Till nästa sprint behövde vi kontrollera att datum, schema och navigation fungerade begripligt samt att vyerna svarade mot våra User Stories.
+
+## Återkoppling och beslut
+
+- **Dokumenterad återkoppling från användare eller andra intressenter under denna sprint:** saknas.
+- **Gemensamma beslut efter granskning i efterhand:** ännu inte dokumenterade.
+- **Datum och deltagare vid eventuell gemensam efterhandsgranskning:** ännu inte dokumenterade.
+
+## Underlag
+
+- [Plan för mockuper och sprintar](../EP-04-mockups-och-sprintar.md)
 - [GitHub-historik](https://github.com/KYH-ShiftSwap/shiftswap-docs/commits/main/)
-- [Dokumentation av EP-04-planen, 9 december](https://github.com/KYH-ShiftSwap/shiftswap-docs/commit/bc10998d2f03cee0ee88c922e0c4e361d6e13756) (dokumenterad efter sprinten).
-- [#16](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/16), [#6](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/6).
+- [User Story om startsidan (#16)](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/16)
+- [User Story om schemat (#6)](https://github.com/KYH-ShiftSwap/shiftswap-docs/issues/6)
