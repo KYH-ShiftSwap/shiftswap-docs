@@ -51,9 +51,6 @@
 
 ## 7. Presentation och examination
 - [X] Förbereda gemensam presentation
-- [ ] Färdigställa individuella loggböcker i Google Docs
-- [ ] Individuell inlämning via Omniway
-
 ---
 
 **Notering:** Projektets kravarbete inleddes med cirka 200 User Stories som successivt bearbetades och reducerades till cirka 100. Därefter valde varje gruppmedlem ut 10 User Stories för gemensam granskning och prioritering. Slutligen fastställdes 20 User Stories som grund för vår Product Backlog och MVP.
